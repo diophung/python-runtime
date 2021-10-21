@@ -7,7 +7,7 @@ apache-libcloud==2.3.0
 argparse==1.4.0
 astroid==1.6.5
 awscli==1.16.1
-babel==2.6.0
+babel==2.9.1
 backports.ssl_match_hostname==3.5.0.1
 bcdoc==0.16.0
 beautifulsoup4==4.6.3
