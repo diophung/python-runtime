@@ -2,4 +2,4 @@
 # https://github.com/pypa/pip/issues/5240
 pip==9.0.3
 setuptools==40.2.0
-wheel==0.31.1
+wheel==0.38.1
